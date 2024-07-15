@@ -1,2 +1,0 @@
-- [Placeholders](https://github.com/belibug/Mold/wiki/Placeholders)
-- [MoldManifest](https://github.com/belibug/Mold/wiki/MoldManifest)
